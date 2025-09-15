@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Project 4 - Aly Ahmed</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/all.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    </head>
+    
+    <body>     
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary shadow">
+            <div class="container ">
+                <a class="navbar-brand text-info-emphasis fs-3" href="index.html" >
+                    <img class="mt-1" src="images/logo.png" alt="" style="height:50px; width:200px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <form class="ms-auto">
+                        <ul class="d-flex flex-lg-row ms-auto m-auto"id="links">
+                            <a class="btn btn-outline-dark m-auto me-1" href="login.html">Login</a>
+                            <a class="btn btn-outline-dark m-auto" href="register.html">Register</a>
+                        </ul>
+                        <ul class="navbar-nav  mb-2 mb-lg-0 d-flex" id="user_info">
+                            <li><a class="nav-link m-auto me-4" href="#" id="user"></a></li>
+                            <li class="nav-item d-flex m-auto ms-0 me-2 shoping_cart">
+                                <a class="fs-4 m-auto ms-0 me-2"><i class="fas fa-shopping-cart"></i></i></a>
+                                <span class="fs-5 m-auto ms-0 me-4" id="badge"></span>
+                                <div class="cart_products rounded">
+                                    <div></div>
+                                    <div class="products_link p-2 fs-5 w-100 mt-2">
+                                        <a href="cartproducts.html">View All Products</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li><a class="btn btn-outline-dark m-auto " href="#" id="logout">Logout</a></li>
+                        </ul>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container p-5 pb-0">
+            <form class="row gy-2 gx-3 align-items-center">
+                <div class="col-auto w-25">
+                    <label class="visually-hidden" for="autoSizingSelect">Preference</label>
+                    <select class="form-select" id="autoSizingSelect">
+                        <option selected>Search by Product Name</option>
+                        <option>Search by Category</option>
+                    </select>
+                </div>
+                <div class="col-auto w-50">
+                    <label for="search" class="visually-hidden">Search</label>
+                    <input type="text" class="form-control" id="search" placeholder="Search">
+                </div>
+                <div class="col-auto w-25">
+                    <button type="submit" class="btn btn-dark w-100">Search</button>
+                </div>
+            </form>
+        </div>
+
+
+        <section class="section-form">
+            <div class="container p-5 mt-2">
+                <div class="row g-5 products">
+              
+                </div>
+            </div>
+        </section>
+        
+        <script src="js/user.js"></script>
+        <script src="js/script.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    </body>
+</html>

@@ -1,0 +1,40 @@
+.card{
+    transition: 0.3s;
+}
+.card:hover{
+    transform: scale(1.03);
+    border: 1px solid rgb(114, 114, 114);
+}
+#user_info {
+    display: none;
+
+}
+.shoping_cart{
+    position: relative;
+}
+.shoping_cart a{
+    cursor: pointer;
+}
+.cart_products{
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(-20%, 40px);
+    background-color: rgb(238, 238, 238);
+    width: 210px !important;
+    padding: 5px;
+    z-index: 1;
+    display: none;
+}
+.products_link{
+    text-align: center;
+    /* box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.2); */
+}
+.cart_products a{
+    text-decoration: none;
+    text-align: center;
+}
+
+#cart_button_remove{
+    display: none;
+}
